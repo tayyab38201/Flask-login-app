@@ -12,6 +12,10 @@
 **A production-shaped login system with a live authentication pipeline visualizer.**
 
 Built with Flask (Python) · MySQL / phpMyAdmin · Vanilla JavaScript · JWT
+<img width="1325" height="609" alt="image" src="https://github.com/user-attachments/assets/27f13eb2-c219-4f59-b32e-81a7d56081de" />
+<img width="1304" height="618" alt="image" src="https://github.com/user-attachments/assets/5b249491-b450-474f-a47b-19c5ef290eac" />
+<img width="667" height="601" alt="image" src="https://github.com/user-attachments/assets/c59cfe91-84ba-4e49-b4ad-56262505744a" />
+
 
 [Features](#-features) · [Quick Start](#-quick-start) · [Full Setup](#-complete-installation-guide) · [API Docs](#-api-reference) · [Architecture](#-how-it-works) · [Troubleshooting](#-troubleshooting)
 
